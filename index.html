@@ -35,8 +35,20 @@
   }
   h1 {
     margin: 0 0 8px;
-    font-size: 2rem;
+    font-size: 2.4rem;
+    font-weight: 800;
     letter-spacing: -0.02em;
+    background: linear-gradient(90deg,
+      #ff5252, #ff9752, #ffd452, #7cff6b, #52d0ff, #7c9eff, #c77cff, #ff5252);
+    background-size: 400% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: rainbow 6s linear infinite;
+  }
+  @keyframes rainbow {
+    to { background-position: 400% center; }
   }
   p.tagline {
     margin: 0 0 28px;
